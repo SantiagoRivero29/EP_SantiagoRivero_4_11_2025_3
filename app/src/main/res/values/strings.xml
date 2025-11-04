@@ -1,0 +1,9 @@
+<resources>
+
+   <string name="app_name">practicaexamen</string>
+    <string name="accelerometer_label_x">X:</string>
+    <string name="accelerometer_label_y">Y:</string>
+    <string name="accelerometer_label_z">Z:</string>
+
+
+</resources>
